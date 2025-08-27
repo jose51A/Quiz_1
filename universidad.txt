@@ -3,3 +3,5 @@ Licenciatura en Desarrollo y gestión de software
 Provincia: Coclé
 
 Distrito: Penonomé
+
+Barrio: Chigoré
